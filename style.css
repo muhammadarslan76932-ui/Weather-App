@@ -1,0 +1,320 @@
+
+:root {
+    --bg: #071526;
+    --card: rgba(20, 45, 70, .78);
+    --border: rgba(255,255,255,.09);
+    --blue: #48c8f5;
+    --muted: #91a9bf;
+    --white: #f3f8ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--white);
+    background:
+      radial-gradient(ellipse at 10% 5%, rgba(24,118,175,.25), transparent 35%),
+      radial-gradient(ellipse at 90% 30%, rgba(75,80,180,.17), transparent 35%),
+      linear-gradient(135deg,#071526,#102c47,#081a30);
+    min-height: 100vh;
+}
+
+.navbar {
+    background: rgba(5,18,34,.85);
+    border-bottom: 1px solid var(--border);
+    padding: 17px 0;
+    backdrop-filter: blur(15px);
+}
+
+.navbar-brand {
+    font-size: 25px;
+    color: white;
+    font-weight: 800;
+}
+
+.navbar-brand span { color: var(--blue); }
+
+.nav-link {
+    color: #c6d8e8 !important;
+    font-size: 14px;
+    margin-left: 15px;
+}
+
+.nav-link:hover { color: var(--blue) !important; }
+
+.navbar-toggler { background: #dceefa; }
+
+.container-main {
+    max-width: 1250px;
+    margin: auto;
+    padding: 0 18px;
+}
+
+.hero {
+    padding: 40px 0 22px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.hero p { color: var(--muted); }
+
+.search-area {
+    display: flex;
+    gap: 10px;
+    max-width: 650px;
+    margin-top: 25px;
+}
+
+.search-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 20px;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    outline: none;
+    background: rgba(255,255,255,.08);
+    color: white;
+}
+
+.search-area input::placeholder { color: #9db1c6; }
+
+.search-area button {
+    border: none;
+    border-radius: 13px;
+    background: var(--blue);
+    color: #061a2d;
+    padding: 12px 22px;
+    font-weight: 700;
+}
+
+.location-button {
+    background: rgba(72,200,245,.12);
+    border: 1px solid rgba(72,200,245,.4);
+    color: var(--blue);
+    border-radius: 12px;
+    padding: 12px 17px;
+}
+
+.panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 19px;
+    padding: 22px;
+    height: 100%;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 12px 35px rgba(0,0,0,.12);
+}
+
+.panel-title {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.muted { color: var(--muted); }
+
+.current-weather {
+    background:
+      radial-gradient(circle at 85% 15%,rgba(73,192,255,.24),transparent 40%),
+      linear-gradient(130deg,#123958,#112a48);
+    border-radius: 22px;
+    border: 1px solid rgba(255,255,255,.12);
+    padding: 30px;
+    min-height: 300px;
+}
+
+.city {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.big-temp {
+    font-size: 68px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.weather-symbol {
+    font-size: 75px;
+}
+
+.weather-desc {
+    color: var(--blue);
+    font-size: 17px;
+    text-transform: capitalize;
+}
+
+.current-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    color: #c5d8e9;
+    font-size: 13px;
+}
+
+.stat-card {
+    background: rgba(255,255,255,.045);
+    border: 1px solid var(--border);
+    padding: 18px;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.stat-card i {
+    color: var(--blue);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.stat-card h6 {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+.stat-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.stat-card p {
+    color: var(--muted);
+    font-size: 11px;
+    margin: 5px 0 0;
+}
+
+.forecast-item {
+    text-align: center;
+    background: rgba(255,255,255,.04);
+    padding: 15px 7px;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    min-width: 0;
+}
+
+.forecast-item .symbol { font-size: 28px; margin: 12px 0; }
+
+.forecast-item h6 { font-size: 12px; }
+
+.forecast-item p {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 5px 0;
+}
+
+.hourly-scroll {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.hourly-item {
+    min-width: 105px;
+    background: rgba(255,255,255,.045);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 15px 8px;
+    text-align: center;
+}
+
+.hourly-item .symbol { font-size: 25px; margin: 12px; }
+
+.hourly-item p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.aqi-number {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.aqi-bar {
+    height: 9px;
+    border-radius: 20px;
+    background: linear-gradient(90deg,#36c87b,#d7df38,#f5a623,#f04f4f,#a94be0);
+    margin: 18px 0;
+}
+
+.air-stat {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+    font-size: 13px;
+}
+
+.air-stat span:last-child { font-weight: 700; }
+
+.sun-box {
+    text-align: center;
+    padding: 20px 10px;
+    background: rgba(255,255,255,.045);
+    border-radius: 14px;
+}
+
+.sun-box i {
+    font-size: 29px;
+    color: #ffca69;
+    margin-bottom: 12px;
+}
+
+.sun-box h5 { font-size: 19px; }
+
+.sun-box p { font-size: 12px; color: var(--muted); }
+
+.unit-btn {
+    background: transparent;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    border-radius: 9px;
+    padding: 7px 12px;
+}
+
+.unit-btn.active {
+    background: var(--blue);
+    color: #071526;
+}
+
+.section-heading {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+#message {
+    color: #ffcc76;
+    margin: 15px 0;
+    font-size: 13px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    margin-top: 55px;
+    padding: 30px 15px;
+    text-align: center;
+    color: var(--muted);
+}
+
+footer strong { color: var(--blue); }
+
+@media(max-width:767px) {
+    .hero h1 { font-size: 28px; }
+    .big-temp { font-size: 52px; }
+    .weather-symbol { font-size: 55px; }
+    .current-weather { padding: 22px 16px; }
+    .panel { padding: 17px; }
+    .forecast-item { padding: 13px 3px; }
+    .forecast-item p { font-size: 10px; }
+}
+
+@media(max-width:400px) {
+    .search-area { flex-wrap: wrap; }
+    .search-area button { width: 100%; }
+}
